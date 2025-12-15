@@ -19,8 +19,8 @@
 
 Usuarios de prueba (según README):
 - Admin: admin@deploytime.com / admin123
-- Colaborador 1: juan@deploytime.com / colaborador123
-- Colaborador 2: maria@deploytime.com / colaborador123
+- Colaborador 1: juanchi@deploytime.com / colaborador123
+- Colaborador 2: lautaro@deploytime.com / colaborador123
 
 ## Desktop (Electron)
 1) Ir a la carpeta del desktop:
