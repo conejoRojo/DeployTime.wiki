@@ -1,4 +1,4 @@
-# 04 — Gestión de Secretos
+# Gestión de Secretos
 
 ## Principios
 - No hay secretos en el repositorio.
