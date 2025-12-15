@@ -1,4 +1,4 @@
-# 05 — Respuesta a Incidentes (playbook)
+# Respuesta a Incidentes (playbook)
 
 ## Alcance
 Incidentes de seguridad **sin intrusión ofensiva**: detección por logs/alertas/hallazgos de CI.
