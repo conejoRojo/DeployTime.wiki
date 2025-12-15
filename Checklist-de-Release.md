@@ -1,4 +1,4 @@
-# 06 — Checklist de Release (Go/No-Go)
+# Checklist de Release (Go/No-Go)
 
 ## Requisitos técnicos
 - Pipeline verde en `main` (SAST/SCA/secret scan).
