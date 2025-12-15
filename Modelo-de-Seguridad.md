@@ -1,4 +1,4 @@
-# 01 — Modelo de Seguridad (amenazas y supuestos)
+# Modelo de Seguridad (amenazas y supuestos)
 
 ## Contexto del producto
 DeployTime combina:
