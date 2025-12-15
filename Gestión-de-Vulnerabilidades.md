@@ -1,4 +1,4 @@
-# 03 — Gestión de Vulnerabilidades (triage y SLAs)
+# Gestión de Vulnerabilidades (triage y SLAs)
 
 ## Fuentes
 - SAST (Semgrep)
