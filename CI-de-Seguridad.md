@@ -1,4 +1,4 @@
-# 02 — CI de Seguridad (pipeline)
+# CI de Seguridad (pipeline)
 
 ## Objetivo
 Convertir controles de seguridad en **checks automáticos** que bloquean merges cuando se detecta riesgo.
